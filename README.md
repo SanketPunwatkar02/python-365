@@ -4,13 +4,13 @@
 
 ## Progress
 
-**Day 151 / 365**
+**Day 152 / 365**
 
 ```text
 ████████████░░░░░░░░░░░░░░░░░░
 ```
 
-**Completion:** 41.37%
+**Completion:** 41.64%
 
 ## Current Module
 
@@ -18,11 +18,11 @@
 
 ## Current Topic
 
-Decorators
+Generators
 
 ## Last Release
 
-2026-11-28
+2026-11-29
 
 ## Overview
 
