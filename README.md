@@ -4,13 +4,13 @@
 
 ## Progress
 
-**Day 152 / 365**
+**Day 153 / 365**
 
 ```text
 ████████████░░░░░░░░░░░░░░░░░░
 ```
 
-**Completion:** 41.64%
+**Completion:** 41.92%
 
 ## Current Module
 
@@ -18,11 +18,11 @@
 
 ## Current Topic
 
-Generators
+Iterators
 
 ## Last Release
 
-2026-11-29
+2026-11-30
 
 ## Overview
 

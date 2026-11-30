@@ -1,6 +1,6 @@
 {
-    "current_day": 152,
+    "current_day": 153,
     "total_days": 365,
-    "current_topic": "Generators",
-    "last_release": "2026-11-29"
+    "current_topic": "Iterators",
+    "last_release": "2026-11-30"
 }
