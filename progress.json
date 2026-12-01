@@ -1,6 +1,6 @@
 {
-    "current_day": 153,
+    "current_day": 154,
     "total_days": 365,
-    "current_topic": "Iterators",
-    "last_release": "2026-11-30"
+    "current_topic": "Context Managers",
+    "last_release": "2026-12-01"
 }

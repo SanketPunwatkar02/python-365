@@ -4,13 +4,13 @@
 
 ## Progress
 
-**Day 153 / 365**
+**Day 154 / 365**
 
 ```text
 ████████████░░░░░░░░░░░░░░░░░░
 ```
 
-**Completion:** 41.92%
+**Completion:** 42.19%
 
 ## Current Module
 
@@ -18,11 +18,11 @@
 
 ## Current Topic
 
-Iterators
+Context Managers
 
 ## Last Release
 
-2026-11-30
+2026-12-01
 
 ## Overview
 
