@@ -4,13 +4,13 @@
 
 ## Progress
 
-**Day 154 / 365**
+**Day 155 / 365**
 
 ```text
 ████████████░░░░░░░░░░░░░░░░░░
 ```
 
-**Completion:** 42.19%
+**Completion:** 42.47%
 
 ## Current Module
 
@@ -18,11 +18,11 @@
 
 ## Current Topic
 
-Context Managers
+Virtual Environments
 
 ## Last Release
 
-2026-12-01
+2026-12-02
 
 ## Overview
 
