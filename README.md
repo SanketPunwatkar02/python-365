@@ -4,13 +4,13 @@
 
 ## Progress
 
-**Day 155 / 365**
+**Day 156 / 365**
 
 ```text
 ████████████░░░░░░░░░░░░░░░░░░
 ```
 
-**Completion:** 42.47%
+**Completion:** 42.74%
 
 ## Current Module
 
@@ -18,11 +18,11 @@
 
 ## Current Topic
 
-Virtual Environments
+Typing
 
 ## Last Release
 
-2026-12-02
+2026-12-04
 
 ## Overview
 
