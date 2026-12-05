@@ -4,13 +4,13 @@
 
 ## Progress
 
-**Day 156 / 365**
+**Day 157 / 365**
 
 ```text
 ████████████░░░░░░░░░░░░░░░░░░
 ```
 
-**Completion:** 42.74%
+**Completion:** 43.01%
 
 ## Current Module
 
@@ -18,11 +18,11 @@
 
 ## Current Topic
 
-Typing
+Enums
 
 ## Last Release
 
-2026-12-04
+2026-12-05
 
 ## Overview
 
