@@ -4,13 +4,13 @@
 
 ## Progress
 
-**Day 158 / 365**
+**Day 159 / 365**
 
 ```text
-████████████░░░░░░░░░░░░░░░░░░
+█████████████░░░░░░░░░░░░░░░░░
 ```
 
-**Completion:** 43.29%
+**Completion:** 43.56%
 
 ## Current Module
 
@@ -18,11 +18,11 @@
 
 ## Current Topic
 
-Collections Module
+Functools
 
 ## Last Release
 
-2026-12-06
+2026-12-07
 
 ## Overview
 
