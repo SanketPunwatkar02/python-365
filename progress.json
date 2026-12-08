@@ -1,6 +1,6 @@
 {
-    "current_day": 159,
+    "current_day": 160,
     "total_days": 365,
-    "current_topic": "Functools",
-    "last_release": "2026-12-07"
+    "current_topic": "itertools",
+    "last_release": "2026-12-08"
 }

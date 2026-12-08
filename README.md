@@ -4,13 +4,13 @@
 
 ## Progress
 
-**Day 159 / 365**
+**Day 160 / 365**
 
 ```text
 █████████████░░░░░░░░░░░░░░░░░
 ```
 
-**Completion:** 43.56%
+**Completion:** 43.84%
 
 ## Current Module
 
@@ -18,11 +18,11 @@
 
 ## Current Topic
 
-Functools
+itertools
 
 ## Last Release
 
-2026-12-07
+2026-12-08
 
 ## Overview
 
