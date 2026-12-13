@@ -4,13 +4,13 @@
 
 ## Progress
 
-**Day 164 / 365**
+**Day 165 / 365**
 
 ```text
 █████████████░░░░░░░░░░░░░░░░░
 ```
 
-**Completion:** 44.93%
+**Completion:** 45.21%
 
 ## Current Module
 
@@ -18,11 +18,11 @@
 
 ## Current Topic
 
-os
+sys
 
 ## Last Release
 
-2026-12-12
+2026-12-13
 
 ## Overview
 
