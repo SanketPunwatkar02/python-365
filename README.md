@@ -4,13 +4,13 @@
 
 ## Progress
 
-**Day 165 / 365**
+**Day 166 / 365**
 
 ```text
 █████████████░░░░░░░░░░░░░░░░░
 ```
 
-**Completion:** 45.21%
+**Completion:** 45.48%
 
 ## Current Module
 
@@ -18,11 +18,11 @@
 
 ## Current Topic
 
-sys
+subprocess
 
 ## Last Release
 
-2026-12-13
+2026-12-14
 
 ## Overview
 
