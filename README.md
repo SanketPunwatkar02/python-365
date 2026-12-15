@@ -4,13 +4,13 @@
 
 ## Progress
 
-**Day 166 / 365**
+**Day 167 / 365**
 
 ```text
 █████████████░░░░░░░░░░░░░░░░░
 ```
 
-**Completion:** 45.48%
+**Completion:** 45.75%
 
 ## Current Module
 
@@ -18,11 +18,11 @@
 
 ## Current Topic
 
-subprocess
+shutil
 
 ## Last Release
 
-2026-12-14
+2026-12-15
 
 ## Overview
 
