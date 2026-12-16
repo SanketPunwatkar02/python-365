@@ -4,13 +4,13 @@
 
 ## Progress
 
-**Day 167 / 365**
+**Day 168 / 365**
 
 ```text
 █████████████░░░░░░░░░░░░░░░░░
 ```
 
-**Completion:** 45.75%
+**Completion:** 46.03%
 
 ## Current Module
 
@@ -18,11 +18,11 @@
 
 ## Current Topic
 
-shutil
+argparse
 
 ## Last Release
 
-2026-12-15
+2026-12-16
 
 ## Overview
 
