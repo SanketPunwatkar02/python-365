@@ -4,13 +4,13 @@
 
 ## Progress
 
-**Day 168 / 365**
+**Day 169 / 365**
 
 ```text
 █████████████░░░░░░░░░░░░░░░░░
 ```
 
-**Completion:** 46.03%
+**Completion:** 46.3%
 
 ## Current Module
 
@@ -18,11 +18,11 @@
 
 ## Current Topic
 
-argparse
+sqlite3
 
 ## Last Release
 
-2026-12-16
+2026-12-17
 
 ## Overview
 
