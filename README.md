@@ -4,13 +4,13 @@
 
 ## Progress
 
-**Day 170 / 365**
+**Day 171 / 365**
 
 ```text
-█████████████░░░░░░░░░░░░░░░░░
+██████████████░░░░░░░░░░░░░░░░
 ```
 
-**Completion:** 46.58%
+**Completion:** 46.85%
 
 ## Current Module
 
@@ -18,11 +18,11 @@
 
 ## Current Topic
 
-urllib
+Calculator
 
 ## Last Release
 
-2026-12-18
+2026-12-19
 
 ## Overview
 
