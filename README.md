@@ -4,13 +4,13 @@
 
 ## Progress
 
-**Day 171 / 365**
+**Day 172 / 365**
 
 ```text
 ██████████████░░░░░░░░░░░░░░░░
 ```
 
-**Completion:** 46.85%
+**Completion:** 47.12%
 
 ## Current Module
 
@@ -18,11 +18,11 @@
 
 ## Current Topic
 
-Calculator
+Password Generator
 
 ## Last Release
 
-2026-12-19
+2026-12-20
 
 ## Overview
 
