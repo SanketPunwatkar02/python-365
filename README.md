@@ -4,13 +4,13 @@
 
 ## Progress
 
-**Day 172 / 365**
+**Day 173 / 365**
 
 ```text
 ██████████████░░░░░░░░░░░░░░░░
 ```
 
-**Completion:** 47.12%
+**Completion:** 47.4%
 
 ## Current Module
 
@@ -18,11 +18,11 @@
 
 ## Current Topic
 
-Password Generator
+Number Guessing Game
 
 ## Last Release
 
-2026-12-20
+2026-12-21
 
 ## Overview
 
