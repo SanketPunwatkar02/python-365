@@ -4,13 +4,13 @@
 
 ## Progress
 
-**Day 173 / 365**
+**Day 174 / 365**
 
 ```text
 ██████████████░░░░░░░░░░░░░░░░
 ```
 
-**Completion:** 47.4%
+**Completion:** 47.67%
 
 ## Current Module
 
@@ -18,11 +18,11 @@
 
 ## Current Topic
 
-Number Guessing Game
+To-Do App
 
 ## Last Release
 
-2026-12-21
+2026-12-22
 
 ## Overview
 
