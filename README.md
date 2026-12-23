@@ -4,13 +4,13 @@
 
 ## Progress
 
-**Day 174 / 365**
+**Day 175 / 365**
 
 ```text
 ██████████████░░░░░░░░░░░░░░░░
 ```
 
-**Completion:** 47.67%
+**Completion:** 47.95%
 
 ## Current Module
 
@@ -18,11 +18,11 @@
 
 ## Current Topic
 
-To-Do App
+Expense Tracker
 
 ## Last Release
 
-2026-12-22
+2026-12-23
 
 ## Overview
 
