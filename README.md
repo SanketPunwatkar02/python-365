@@ -4,13 +4,13 @@
 
 ## Progress
 
-**Day 175 / 365**
+**Day 176 / 365**
 
 ```text
 ██████████████░░░░░░░░░░░░░░░░
 ```
 
-**Completion:** 47.95%
+**Completion:** 48.22%
 
 ## Current Module
 
@@ -18,11 +18,11 @@
 
 ## Current Topic
 
-Expense Tracker
+Weather App
 
 ## Last Release
 
-2026-12-23
+2026-12-24
 
 ## Overview
 
