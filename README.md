@@ -4,13 +4,13 @@
 
 ## Progress
 
-**Day 176 / 365**
+**Day 177 / 365**
 
 ```text
 ██████████████░░░░░░░░░░░░░░░░
 ```
 
-**Completion:** 48.22%
+**Completion:** 48.49%
 
 ## Current Module
 
@@ -18,11 +18,11 @@
 
 ## Current Topic
 
-Weather App
+Web Scraper
 
 ## Last Release
 
-2026-12-24
+2026-12-25
 
 ## Overview
 
