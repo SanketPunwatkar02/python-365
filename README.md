@@ -4,13 +4,13 @@
 
 ## Progress
 
-**Day 177 / 365**
+**Day 178 / 365**
 
 ```text
 ██████████████░░░░░░░░░░░░░░░░
 ```
 
-**Completion:** 48.49%
+**Completion:** 48.77%
 
 ## Current Module
 
@@ -18,11 +18,11 @@
 
 ## Current Topic
 
-Web Scraper
+REST API Client
 
 ## Last Release
 
-2026-12-25
+2026-12-26
 
 ## Overview
 
