@@ -4,13 +4,13 @@
 
 ## Progress
 
-**Day 178 / 365**
+**Day 179 / 365**
 
 ```text
 ██████████████░░░░░░░░░░░░░░░░
 ```
 
-**Completion:** 48.77%
+**Completion:** 49.04%
 
 ## Current Module
 
@@ -18,11 +18,11 @@
 
 ## Current Topic
 
-REST API Client
+Portfolio Project
 
 ## Last Release
 
-2026-12-26
+2026-12-27
 
 ## Overview
 
