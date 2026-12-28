@@ -4,13 +4,13 @@
 
 ## Progress
 
-**Day 179 / 365**
+**Day 180 / 365**
 
 ```text
 ██████████████░░░░░░░░░░░░░░░░
 ```
 
-**Completion:** 49.04%
+**Completion:** 49.32%
 
 ## Current Module
 
@@ -18,11 +18,11 @@
 
 ## Current Topic
 
-Portfolio Project
+Final Project
 
 ## Last Release
 
-2026-12-27
+2026-12-28
 
 ## Overview
 
