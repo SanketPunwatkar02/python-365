@@ -4,13 +4,13 @@
 
 ## Progress
 
-**Day 180 / 365**
+**Day 181 / 365**
 
 ```text
 ██████████████░░░░░░░░░░░░░░░░
 ```
 
-**Completion:** 49.32%
+**Completion:** 49.59%
 
 ## Current Module
 
@@ -18,11 +18,11 @@
 
 ## Current Topic
 
-Final Project
+Variables and Data Types
 
 ## Last Release
 
-2026-12-28
+2026-12-29
 
 ## Overview
 
