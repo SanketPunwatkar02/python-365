@@ -4,13 +4,13 @@
 
 ## Progress
 
-**Day 181 / 365**
+**Day 182 / 365**
 
 ```text
 ██████████████░░░░░░░░░░░░░░░░
 ```
 
-**Completion:** 49.59%
+**Completion:** 49.86%
 
 ## Current Module
 
@@ -18,11 +18,11 @@
 
 ## Current Topic
 
-Variables and Data Types
+Input and Output
 
 ## Last Release
 
-2026-12-29
+2026-12-30
 
 ## Overview
 
