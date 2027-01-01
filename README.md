@@ -4,13 +4,13 @@
 
 ## Progress
 
-**Day 183 / 365**
+**Day 184 / 365**
 
 ```text
 ███████████████░░░░░░░░░░░░░░░
 ```
 
-**Completion:** 50.14%
+**Completion:** 50.41%
 
 ## Current Module
 
@@ -18,11 +18,11 @@
 
 ## Current Topic
 
-Comments and Code Style
+Operators
 
 ## Last Release
 
-2026-12-31
+2027-01-01
 
 ## Overview
 
