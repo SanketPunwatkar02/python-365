@@ -4,13 +4,13 @@
 
 ## Progress
 
-**Day 184 / 365**
+**Day 185 / 365**
 
 ```text
 ███████████████░░░░░░░░░░░░░░░
 ```
 
-**Completion:** 50.41%
+**Completion:** 50.68%
 
 ## Current Module
 
@@ -18,11 +18,11 @@
 
 ## Current Topic
 
-Operators
+Type Conversion
 
 ## Last Release
 
-2027-01-01
+2027-01-02
 
 ## Overview
 
